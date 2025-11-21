@@ -1,0 +1,15 @@
+
+I am teaching about the Universe in my playlist. 
+Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, and the text at that time:  
+
+
+[{"title":"Who Created 'Nothing' Our Universe Formed From","number":"2","start":0.0,"end":5.9,"text":" How was our universe born?"},{"title":"Who Created 'Nothing' Our Universe Formed From","number":"2","start":389.48,"end":392.84,"text":" They say that yes, our universe isn't the first one."},{"title":"How Big is The Universe","number":"4","start":35.36,"end":41.7,"text":" scale of our universe. As we leave Earth's embrace, the first marker on our cosmic journey"},{"title":"How Big is The Universe","number":"4","start":394.02,"end":398.98,"text":" light years from Earth. This bubble represents the farthest extent of human influence in"},{"title":"How Big is The Universe","number":"4","start":382.22,"end":388.54,"text":" billions of stars, each potentially hosting their own planetary systems. Within this immense"},{"title":"How Big is The Universe","number":"4","start":114.18,"end":120.74,"text":" own solar system. The sun, a fiery behemoth, provides life-sustaining energy to our planet"},{"title":"How Big is The Universe","number":"4","start":285.54,"end":290.62,"text":" solar wind is stopped by the interstellar medium. This is where the influence of our"},{"title":" Is Universe inside black hole","number":"3","start":205.44,"end":206.48,"text":" So what did they find?"},{"title":" Is Universe inside black hole","number":"3","start":222.92,"end":225.64,"text":" that rotates because some other force set it"},{"title":" Is Universe inside black hole","number":"3","start":206.48,"end":209.72,"text":" That 2 thirds of the spiral galaxies measured"},{"title":"How Big is The Universe","number":"4","start":328.9,"end":335.62,"text":" the AU, a measure so convenient within our solar system, begins to lose its practicality."},{"title":"Who Created 'Nothing' Our Universe Formed From","number":"2","start":300.4,"end":304.72,"text":" It consists of small segments and makes short pauses."},{"title":" Is Universe inside black hole","number":"3","start":378.96,"end":381.8,"text":" continues into the black hole itself."},{"title":"Who Created 'Nothing' Our Universe Formed From","number":"2","start":360.92,"end":364.88,"text":" Unfortunately, we don't have enough knowledge to find all the evidence for it."},{"title":" Is Universe inside black hole","number":"3","start":446.32,"end":450.0,"text":" check out the new season of The Secret of Skinwalker Ranch"}]  
+---------------------------------  
+"when did the universe begin?"  
+
+The user asked this question related to the video chunks. 
+You have to answer in a human way (don’t mention the above format, it’s just for you). 
+Explain where and how much content is taught in which video (mention the video number, title, and the timestamp). 
+Guide the user to go to that particular video.  
+
+If the user asks an unrelated question, tell them that you can only answer questions related to the Universe playlist.
